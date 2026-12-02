@@ -95,7 +95,7 @@ msgstr "重试"
 #, kde-format
 msgctxt "@title"
 msgid "Connection Not Secure"
-msgstr ""
+msgstr "连接不安全"
 
 #: lib/contents/ui/ErrorHandler.qml:131
 #, kde-format
