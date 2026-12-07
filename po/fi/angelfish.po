@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-angelfish\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 03:11+0000\n"
-"PO-Revision-Date: 2026-08-26 12:20+0300\n"
+"PO-Revision-Date: 2026-11-05 16:49+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -501,18 +501,18 @@ msgstr "translator@legisign.org"
 #: src/main.cpp:75
 #, kde-format
 msgid "A browser engine based on Chromium for embeding web content."
-msgstr ""
+msgstr "Chromiumiin perustuva selainmoottori verkkosisällön upotukseen."
 
 #: src/main.cpp:77
 #, kde-format
 msgctxt "<version number> (built against <possibly different version number>)"
 msgid "%1 (built against %2)"
-msgstr ""
+msgstr "%1 (koostettu versiolla %2)"
 
 #: src/main.cpp:83
 #, kde-format
 msgid "Web browser project developed by Google."
-msgstr ""
+msgstr "Googlen kehittämä verkkoselainprojekti."
 
 #: src/main.cpp:92
 #, kde-format
@@ -660,9 +660,7 @@ msgid "About Angelfish"
 msgstr "Tietoa Angelfishistä"
 
 #: src/qml/desktop/Desktop.qml:458
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "New Tab"
+#, kde-format
 msgctxt "@action:toolbutton"
 msgid "New Tab"
 msgstr "Uusi välilehti"
@@ -1139,15 +1137,7 @@ msgid "Navigation Bar"
 msgstr "Navigointirivi"
 
 #: src/settings/SettingsNavigationBarPage.qml:27
-#, fuzzy, kde-format
-#| msgid ""
-#| "Choose the buttons enabled in navigation bar. Some of the buttons can be "
-#| "hidden only in portrait orientation of the browser and are always shown "
-#| "if the browser is wider than its height.\n"
-#| "\n"
-#| " Note that if you disable the menu buttons, you will be able to access "
-#| "the menus either by swiping from the left or right side or to a side "
-#| "along the bottom of the window."
+#, kde-format
 msgid ""
 "Choose the buttons enabled in the navigation bar. Some of the buttons can be "
 "hidden only in portrait orientation of the browser and are always shown if "
@@ -1155,10 +1145,7 @@ msgid ""
 msgstr ""
 "Valitse navigointirivin painikkeet. Jotkin painikkeista voi piilottaa vain "
 "selaimen pystyasennossa eli ne näytetään aina selaimen ollessa korkeuttaan "
-"leveämpi.\n"
-"\n"
-"Huomaa, että jos poistat valikkopainikkeen käytöstä, valikkoon pääsee "
-"pyyhkäisemällä vasemmalta oikealle tai ikkunan alaosaan."
+"leveämpi."
 
 #: src/settings/SettingsNavigationBarPage.qml:36
 #, kde-format
