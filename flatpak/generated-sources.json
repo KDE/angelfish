@@ -158,66 +158,66 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/cxx/cxx-1.0.205.crate",
-        "sha256": "c8a02bfeba9074b2bbb39492c9b0908ec854f455a3cccdcde7a1de55e2315e40",
-        "dest": "cargo/vendor/cxx-1.0.205"
+        "url": "https://static.crates.io/crates/cxx/cxx-1.0.206.crate",
+        "sha256": "e19ec635c6449d7e7eb7cd21c5ffe4d500a5197e7c3458914313375e298712e7",
+        "dest": "cargo/vendor/cxx-1.0.206"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"c8a02bfeba9074b2bbb39492c9b0908ec854f455a3cccdcde7a1de55e2315e40\", \"files\": {}}",
-        "dest": "cargo/vendor/cxx-1.0.205",
+        "contents": "{\"package\": \"e19ec635c6449d7e7eb7cd21c5ffe4d500a5197e7c3458914313375e298712e7\", \"files\": {}}",
+        "dest": "cargo/vendor/cxx-1.0.206",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/cxx-build/cxx-build-1.0.205.crate",
-        "sha256": "bbc2ac76997619d2d888b58ad79488f1c835de41ca4dd3dd7082acf4ecb0a50f",
-        "dest": "cargo/vendor/cxx-build-1.0.205"
+        "url": "https://static.crates.io/crates/cxx-build/cxx-build-1.0.206.crate",
+        "sha256": "5529851d3b5cbc6490674021b297194860a4333fcb3a46210887495aeaee5ddc",
+        "dest": "cargo/vendor/cxx-build-1.0.206"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"bbc2ac76997619d2d888b58ad79488f1c835de41ca4dd3dd7082acf4ecb0a50f\", \"files\": {}}",
-        "dest": "cargo/vendor/cxx-build-1.0.205",
+        "contents": "{\"package\": \"5529851d3b5cbc6490674021b297194860a4333fcb3a46210887495aeaee5ddc\", \"files\": {}}",
+        "dest": "cargo/vendor/cxx-build-1.0.206",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/cxxbridge-cmd/cxxbridge-cmd-1.0.205.crate",
-        "sha256": "54a486ed16a3f2a053fe7f5b98db4c1a59846a23e8cb9e49f9d1bd48830d51a2",
-        "dest": "cargo/vendor/cxxbridge-cmd-1.0.205"
+        "url": "https://static.crates.io/crates/cxxbridge-cmd/cxxbridge-cmd-1.0.206.crate",
+        "sha256": "878b55344f1a9882f9d28f0bf1fb063a2b9269d8ed4789f1891d560099f9a2b4",
+        "dest": "cargo/vendor/cxxbridge-cmd-1.0.206"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"54a486ed16a3f2a053fe7f5b98db4c1a59846a23e8cb9e49f9d1bd48830d51a2\", \"files\": {}}",
-        "dest": "cargo/vendor/cxxbridge-cmd-1.0.205",
+        "contents": "{\"package\": \"878b55344f1a9882f9d28f0bf1fb063a2b9269d8ed4789f1891d560099f9a2b4\", \"files\": {}}",
+        "dest": "cargo/vendor/cxxbridge-cmd-1.0.206",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/cxxbridge-flags/cxxbridge-flags-1.0.205.crate",
-        "sha256": "c72569be94e2283764d334cd285980b747dbe221e27e315484eb6bcd93fa808a",
-        "dest": "cargo/vendor/cxxbridge-flags-1.0.205"
+        "url": "https://static.crates.io/crates/cxxbridge-flags/cxxbridge-flags-1.0.206.crate",
+        "sha256": "b17ec548326d34cff2108f04691d385e3c4b9c2ac5ed07b6dd965e2acf470c3c",
+        "dest": "cargo/vendor/cxxbridge-flags-1.0.206"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"c72569be94e2283764d334cd285980b747dbe221e27e315484eb6bcd93fa808a\", \"files\": {}}",
-        "dest": "cargo/vendor/cxxbridge-flags-1.0.205",
+        "contents": "{\"package\": \"b17ec548326d34cff2108f04691d385e3c4b9c2ac5ed07b6dd965e2acf470c3c\", \"files\": {}}",
+        "dest": "cargo/vendor/cxxbridge-flags-1.0.206",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/cxxbridge-macro/cxxbridge-macro-1.0.205.crate",
-        "sha256": "423e795284a7f7b3f843c956a5322c4bc497b60c2dd1a6339da10313cb18d575",
-        "dest": "cargo/vendor/cxxbridge-macro-1.0.205"
+        "url": "https://static.crates.io/crates/cxxbridge-macro/cxxbridge-macro-1.0.206.crate",
+        "sha256": "c62f81fe0e8a827b807e0381d3ce65fcf4f624971af4eb0cdb964cfb92468faa",
+        "dest": "cargo/vendor/cxxbridge-macro-1.0.206"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"423e795284a7f7b3f843c956a5322c4bc497b60c2dd1a6339da10313cb18d575\", \"files\": {}}",
-        "dest": "cargo/vendor/cxxbridge-macro-1.0.205",
+        "contents": "{\"package\": \"c62f81fe0e8a827b807e0381d3ce65fcf4f624971af4eb0cdb964cfb92468faa\", \"files\": {}}",
+        "dest": "cargo/vendor/cxxbridge-macro-1.0.206",
         "dest-filename": ".cargo-checksum.json"
     },
     {
