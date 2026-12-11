@@ -2,14 +2,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/adblock/adblock-0.13.6.crate",
-        "sha256": "7d0e54f8c5fda98d15b910f3d787a6290cbdf5448b6318ce4fcaa39ff8ce2b0c",
-        "dest": "cargo/vendor/adblock-0.13.6"
+        "url": "https://static.crates.io/crates/adblock/adblock-0.13.7.crate",
+        "sha256": "6c8c9cc951cbdcb3a8687dc2d604e8faa1cec36adadb119ff90ee005b594c7e3",
+        "dest": "cargo/vendor/adblock-0.13.7"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"7d0e54f8c5fda98d15b910f3d787a6290cbdf5448b6318ce4fcaa39ff8ce2b0c\", \"files\": {}}",
-        "dest": "cargo/vendor/adblock-0.13.6",
+        "contents": "{\"package\": \"6c8c9cc951cbdcb3a8687dc2d604e8faa1cec36adadb119ff90ee005b594c7e3\", \"files\": {}}",
+        "dest": "cargo/vendor/adblock-0.13.7",
         "dest-filename": ".cargo-checksum.json"
     },
     {
