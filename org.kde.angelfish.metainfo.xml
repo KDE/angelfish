@@ -68,7 +68,7 @@
   <summary xml:lang="ka">ბრაუზერი მობილური მოწყობილობებისთვის</summary>
   <summary xml:lang="ko">모바일 장치용 웹 브라우저</summary>
   <summary xml:lang="lt">Saityno naršyklė mobiliesiems įrenginiams</summary>
-  <summary xml:lang="lv">Tīmekļa pārlūks mobilajā ierīcēm</summary>
+  <summary xml:lang="lv">Tīmekļa pārlūks mobilajām ierīcēm</summary>
   <summary xml:lang="nl">Webbrowser voor mobiele apparaten</summary>
   <summary xml:lang="nn">Nettlesar for mobile einingar</summary>
   <summary xml:lang="pa">ਮੋਬਾਈਲ ਡਿਵਾਈਸਾਂ ਲਈ ਵੈੱਬ-ਬਰਾਊਜ਼ਰ</summary>
@@ -121,7 +121,7 @@
     <p xml:lang="ka">Angelfish თანამედროვე ბრაუზერია მობილური მოწყობილობებისთვის</p>
     <p xml:lang="ko">Angelfish는 현대적인 모바일 웹 브라우저입니다</p>
     <p xml:lang="lt">Angelfish yra šiuolaikinė mobilioji saityno naršyklė</p>
-    <p xml:lang="lv">„Angelfish“ ir moderna tīmekļa pārlūkprogramma</p>
+    <p xml:lang="lv">„Angelfish“ ir moderna mobilā tīmekļa pārlūkprogramma</p>
     <p xml:lang="nl">Angelfish is een moderne mobiele webbrowser</p>
     <p xml:lang="nn">Angelfish er ein moderne nettlesar for mobiltelefonar.</p>
     <p xml:lang="pa">ਐਂਜਲਫਿਸ਼ ਨਵੇਂ ਜ਼ਮਾਨੇ ਦਾ ਮੋਬਾਈਲ ਵੈੱਬ-ਬਰਾਊਜ਼ਰ ਹੈ</p>
@@ -214,7 +214,7 @@
       <li xml:lang="ka">სანიშნები</li>
       <li xml:lang="ko">책갈피</li>
       <li xml:lang="lt">žymeles</li>
-      <li xml:lang="lv">grāmatzīmess</li>
+      <li xml:lang="lv">grāmatzīmes</li>
       <li xml:lang="nl">bladwijzers</li>
       <li xml:lang="nn">bokmerke</li>
       <li xml:lang="pa">ਬੁੱਕਮਾਰਕ</li>
@@ -614,7 +614,7 @@
           <li xml:lang="ka">ჩანართების ზოლის დამალვის დაშვება, როცა ღიაა, მხოლოდ, ერთი ჩანართი</li>
           <li xml:lang="ko">탭 한 개만 열려 있을 때 탭 표시줄 숨기기 허용</li>
           <li xml:lang="lt">Leidžiama slėpti kortelių juostą, kai atverta viena kortelė</li>
-          <li xml:lang="lv">Ļauts slēpt ciļņu joslu, kad ir atvērta tikai viena cilne</li>
+          <li xml:lang="lv">Atļauts slēpt ciļņu joslu, kad ir atvērta tikai viena cilne</li>
           <li xml:lang="nl">Toestaan de tabbladbalk te verbergen wanneer een enkel tabblad open is</li>
           <li xml:lang="pt-BR">Permite ocultar a barra de abas quando apenas uma aba estiver aberta</li>
           <li xml:lang="ru">Возможность скрывать панель вкладок при одной открытой вкладке</li>
@@ -714,7 +714,7 @@
           <li xml:lang="ka">გასწორდა ვებაპის ჩანაწერების არჩვენება phosh-ში</li>
           <li xml:lang="ko">Phosh에 웹 앱 항목이 표시되지 않는 문제 수정</li>
           <li xml:lang="lt">Ištaisyta klaida, kai įrašai nebuvo rodomi „Phosh“ aplinkoje</li>
-          <li xml:lang="lv">Labota tīmekļa lietotņu ierakstu neparādīšanās „phosh“</li>
+          <li xml:lang="lv">Labota tīmekļa lietotņu ierakstu neparādīšanās „phosh“ vidē</li>
           <li xml:lang="nl">Los het probleem op dat webapp-items niet worden weergegeven in Phosh</li>
           <li xml:lang="pt-BR">Corrigido problema em que entradas de aplicativos web não aparecem no Phosh</li>
           <li xml:lang="ru">Исправлено отсутствие записей веб-приложений в Phosh</li>
@@ -745,7 +745,7 @@
           <li xml:lang="ka">გადმოწერების ჩვენება კომპიუტერის ვერსიაში</li>
           <li xml:lang="ko">데스크톱 버전에서 다운로드 표시</li>
           <li xml:lang="lt">Darbalaukio versijoje parodomi atsiuntimai</li>
-          <li xml:lang="lv">Parādīt lejupielādes darbvirsmas versijā</li>
+          <li xml:lang="lv">Lejupielādes parādītas darbvirsmas versijā</li>
           <li xml:lang="nl">Downloads in de bureaubladversie tonen</li>
           <li xml:lang="pt-BR">Exibir downloads na versão para desktop</li>
           <li xml:lang="ru">Просмотр загрузки в версии для настольных компьютеров</li>
@@ -814,7 +814,7 @@
           <li xml:lang="ka">გასწორდა გვერდის სათაურის ჩვენება ჩანართების გადამრთველში</li>
           <li xml:lang="ko">탭 전환기의 페이지 제목 표시 수정</li>
           <li xml:lang="lt">Ištaisytas puslapio pavadinimo atvaizdavimas kortelių perjungiklyje</li>
-          <li xml:lang="lv">Labota vietņu virsraksta parādīšanas ciļņu pārslēdzējā</li>
+          <li xml:lang="lv">Labota lapas virsraksta parādīšana ciļņu pārslēdzējā</li>
           <li xml:lang="nl">De paginatitel tonen in tabbladwisselaar repareren</li>
           <li xml:lang="pt-BR">Corrigido o problema de exibição do título da página no seletor de abas</li>
           <li xml:lang="ru">Исправлено отображение заголовка страницы в переключателе вкладок</li>
@@ -969,7 +969,7 @@
           <li xml:lang="ka">მხტუნარას ჩვენება, როცა URL-ის პანელს ფოკუსი აქვს, აჩვენებს ისტორიას და შესაბამის ტექსტს მიმდინარე URL-ისთვის</li>
           <li xml:lang="ko">URL 표시줄에 포커스가 맞춰져 있을 때 현재 URL의 과거 기록과 연관 텍스트를 표시하는 팝업 표시</li>
           <li xml:lang="lt">Rodomas iškylantysis langas, kai URL juosta sufokusuota ir atvaizduoja istoriją bei su esamu URL adresu susijusį tekstą</li>
-          <li xml:lang="lv">Parādīs izlecošo logu, kad fokusā ir URL joslā, parādot vēsturi un ar pašreizējo URL saistīto tekstu</li>
+          <li xml:lang="lv">Kad URL josla ir fokusā, tiek parādīts uznirstošais logs ar vēsturi un pašreizējam URL saistītu tekstu</li>
           <li xml:lang="nl">Toon een pop-upvenster wanneer de URL-balk is geselecteerd, met de geschiedenis en gerelateerde tekst voor de huidige URL.</li>
           <li xml:lang="pt-BR">Exibir uma janela pop-up quando a barra de URL estiver em foco, mostrando o histórico e o texto relacionado à URL atual</li>
           <li xml:lang="ru">Вывод всплывающего окна при фокусировке на адресной строке с историей и связанным текстом для текущего URL</li>
@@ -1000,7 +1000,7 @@
           <li xml:lang="ka">უკეთესი ნაგულისხმევი user-agent-ის გამოყენება მობილური მოწყობილობებისთვის</li>
           <li xml:lang="ko">모바일 장치의 기본 User-Agent 개선</li>
           <li xml:lang="lt">Naudojamas geresnis numatytasis naudotojo agentas mobiliesiems įrenginiams</li>
-          <li xml:lang="lv">Lietot labāku noklusējum lietotāja aģentu mobilajām ierīcēm</li>
+          <li xml:lang="lv">Labāks noklusējuma lietotāja aģents mobilajām ierīcēm</li>
           <li xml:lang="nl">Gebruik een betere standaard gebruikersagent voor mobiele apparaten</li>
           <li xml:lang="pt-BR">Uso de um agente de usuário padrão melhor para dispositivos móveis</li>
           <li xml:lang="ru">Использован более подходящий пользовательский агент по умолчанию для мобильных устройств</li>
@@ -1038,7 +1038,7 @@
           <li xml:lang="ka">დაემატა ქმედების ღილაკი ისტორიის გასასუფთავებლად</li>
           <li xml:lang="ko">과거 기록 비우기 동작 단추 추가</li>
           <li xml:lang="lt">Pridėtas veiksmo mygtukas, skirtas išvalyti istoriją</li>
-          <li xml:lang="lv">Pievienot pogu vēstures notīrīšanai</li>
+          <li xml:lang="lv">Pievienota poga vēstures notīrīšanai</li>
           <li xml:lang="nl">Voeg een actieknop toe om de geschiedenis te wissen</li>
           <li xml:lang="pt-BR">Adicionado botão de ação para limpar o histórico</li>
           <li xml:lang="ru">Добавлена кнопка действия для очистки истории</li>
@@ -1100,7 +1100,7 @@
           <li xml:lang="ka">მომხმარებლებისთვის SSL შეცდომების გამოტოვების უფლების მიცემა</li>
           <li xml:lang="ko">SSL 오류 무시 허용</li>
           <li xml:lang="lt">Leidžiama naudotojui nepaisyti SSL klaidų</li>
-          <li xml:lang="lv">Atļaut lietotājam ignorēt SSL kļūdas</li>
+          <li xml:lang="lv">Lietotājam atļauts ignorēt SSL kļūdas</li>
           <li xml:lang="nl">Sta de gebruiker toe SSL-fouten te negeren</li>
           <li xml:lang="pt-BR">Permite que o usuário ignore erros SSL</li>
           <li xml:lang="ru">Пользователю разрешено игнорировать ошибки SSL</li>
