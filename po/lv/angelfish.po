@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the angelfish package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: angelfish\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 01:06+0000\n"
-"PO-Revision-Date: 2026-11-11 14:45+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -175,8 +176,8 @@ msgid ""
 "The website asks for confirmation that you want to leave. Unsaved "
 "information might not be saved."
 msgstr ""
-"Lapa jautā apstiprinājumu, ka vēlaties to pamest. Nesaglabātā informācija "
-"netiks saglabāta."
+"Tīmekļa vietne lūdz apstiprināt, ka vēlaties to pamest. Nesaglabātā "
+"informācija, iespējams, netiks saglabāta."
 
 #: lib/contents/ui/JavaScriptDialogSheet.qml:79
 #, kde-format
@@ -213,7 +214,7 @@ msgid ""
 "Site wants to open a new tab:\n"
 "%1"
 msgstr ""
-"Lapa vēlas atvērt jaunu cilni: \n"
+"Vietne vēlas atvērt jaunu cilni:\n"
 "%1"
 
 #: lib/contents/ui/NewTabQuestion.qml:19
@@ -248,14 +249,14 @@ msgstr ""
 #, kde-format
 msgid "Do you want to allow the website <b>%1</b> to share your <b>screen</b>?"
 msgstr ""
-"Vai vēlaties ļaut ar tīmekļa lapu <b>%1</b> kopīgot jūsu <b>ekrānu</b>?"
+"Vai vēlaties atļaut tīmekļa vietnei <b>%1</b> kopīgot jūsu <b>ekrānu</b>?"
 
 #: lib/contents/ui/PermissionQuestion.qml:30
 #, kde-format
 msgid ""
 "Do you want to allow the website <b>%1</b> to share the sound <b>output</b>?"
 msgstr ""
-"Vai vēlaties ļaut ar tīmekļa lapu <b>%1</b> kopīgot <b>skaņas izvadi</b>?"
+"Vai vēlaties atļaut tīmekļa vietnei <b>%1</b> kopīgot <b>skaņas izvadi</b>?"
 
 #: lib/contents/ui/PermissionQuestion.qml:32
 #, kde-format
@@ -355,7 +356,7 @@ msgstr "Tīmekļa vietne ir atvērta jaunā cilnē"
 #, kde-format
 msgctxt "@info:status"
 msgid "Entered Full Screen mode"
-msgstr "Iegāja pilnekrāna režīmā"
+msgstr "Ieslēgts pilnekrāna režīms"
 
 #: lib/contents/ui/WebView.qml:382
 #, kde-format
@@ -379,7 +380,7 @@ msgstr "Pauzēt"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unmute"
-msgstr "Noņemt klusumu"
+msgstr "Atjaunot skaņu"
 
 #: lib/contents/ui/WebView.qml:550
 #, kde-format
@@ -529,7 +530,7 @@ msgstr "Kopēt"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
-msgstr "Griezt"
+msgstr "Izgriezt"
 
 #: lib/contents/ui/WebView.qml:716
 #, kde-format
@@ -554,7 +555,7 @@ msgstr "Kopīgot lapu"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "View Page Source"
-msgstr "Skatīt lapas avotu"
+msgstr "Skatīt lapas pirmkodu"
 
 #: src/main.cpp:70
 #, kde-format
@@ -581,7 +582,7 @@ msgstr "toms.trasuns@posteo.net"
 #: src/main.cpp:75
 #, kde-format
 msgid "A browser engine based on Chromium for embeding web content."
-msgstr "Pārlūka dzinis iegultam tīmekļa saturam balstās uz „Chromium“."
+msgstr "Pārlūka dzinējs tīmekļa satura iegulšanai, balstīts uz „Chromium“."
 
 #: src/main.cpp:77
 #, kde-format
@@ -592,7 +593,7 @@ msgstr "%1 (būvēts pret %2)"
 #: src/main.cpp:83
 #, kde-format
 msgid "Web browser project developed by Google."
-msgstr "„Google“ izstrādāts pārlūkprogrammas projekts"
+msgstr "„Google“ izstrādāts pārlūkprogrammas projekts."
 
 #: src/main.cpp:92
 #, kde-format
@@ -605,13 +606,14 @@ msgctxt "@info"
 msgid ""
 "The adblocker is missing its filter lists, do you want to download them now?"
 msgstr ""
-"Reklāmas bloķētājam trūkst filtru saraksta, vai vēlaties to lejupielādēt?"
+"Reklāmu bloķētājam trūkst filtru sarakstu. Vai vēlaties tos lejupielādēt "
+"tagad?"
 
 #: src/qml/AdblockFilterDownloadQuestion.qml:37
 #, kde-format
 msgctxt "@info"
 msgid "Downloading…"
-msgstr "Lejupielādē..."
+msgstr "Lejupielādē…"
 
 #: src/qml/AdblockFilterDownloadQuestion.qml:43
 #, kde-format
@@ -641,7 +643,7 @@ msgstr "Aizvērt"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search or enter URL…"
-msgstr "Meklēt vai ierakstīt URL..."
+msgstr "Meklēt vai ierakstīt URL…"
 
 #: src/qml/desktop/Desktop.qml:381 src/qml/desktop/DesktopTabs.qml:272
 #: src/qml/Navigation.qml:466
@@ -714,7 +716,7 @@ msgstr "Rādīt rīkus izstrādātājiem"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Find in Page"
-msgstr "Atrast lapā"
+msgstr "Meklēt lapā"
 
 #: src/qml/desktop/Desktop.qml:490 src/qml/Mobile.qml:384
 #, kde-format
@@ -828,7 +830,7 @@ msgstr "Nav aktīvu lejupielāžu"
 #, kde-format
 msgctxt "@info:progress"
 msgid "Starting…"
-msgstr "Ieslēdzas..."
+msgstr "Sāk…"
 
 #: src/qml/Downloads.qml:98
 #, kde-format
@@ -876,7 +878,7 @@ msgstr "Turpināt"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search…"
-msgstr "Meklēt vēsturē..."
+msgstr "Meklēt vēsturē…"
 
 #: src/qml/History.qml:14
 #, kde-format
@@ -924,7 +926,7 @@ msgstr "Pievienots grāmatzīmēm"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Bookmark"
-msgstr "Grāmatzīme"
+msgstr "Pievienot grāmatzīmēm"
 
 #: src/qml/Mobile.qml:375
 #, kde-format
@@ -960,7 +962,7 @@ msgstr "Apturēt ielādi"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: src/qml/Navigation.qml:439
 #, kde-format
@@ -1003,7 +1005,7 @@ msgstr "Lietotnes nosaukums"
 #, kde-format
 msgctxt "@title:window"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/settings/AngelfishConfigurationView.qml:20
 #, kde-format
@@ -1023,7 +1025,7 @@ msgstr "Tīmekļa lietotnes"
 #, kde-format
 msgctxt "@title:window"
 msgid "Search Engines"
-msgstr "Meklētājs"
+msgstr "Meklētāji"
 
 #: src/settings/AngelfishConfigurationView.qml:38
 #: src/settings/DesktopHomeSettingsPage.qml:16
@@ -1075,7 +1077,7 @@ msgstr "Vienmēr rādīt ciļņu joslu"
 #: src/settings/DesktopHomeSettingsPage.qml:83
 #, kde-format
 msgid "The tab bar will be displayed even if there is only one tab open."
-msgstr "Ciļņu josla būs redzama arī tad, ja būs atvērta tikai viena cilne"
+msgstr "Ciļņu josla būs redzama arī tad, ja būs atvērta tikai viena cilne."
 
 #: src/settings/SettingsAdblock.qml:16
 #, kde-format
@@ -1178,7 +1180,7 @@ msgstr "Pēc atvēršanas pārslēgties uz jauno cilni"
 msgid ""
 "When you open a link, image or media in a new tab, switch to it immediately."
 msgstr ""
-"Atverot saiti, attēlu vai multividi jaunā cilnē, uzreiz pārslēgties uz to"
+"Atverot saiti, attēlu vai multividi jaunā cilnē, uzreiz pārslēgties uz to."
 
 #: src/settings/SettingsGeneral.qml:69
 #, kde-format
@@ -1192,8 +1194,8 @@ msgid ""
 "Scrolling is smoother and will not stop suddenly when you stop scrolling. "
 "Requires app restart to take effect."
 msgstr ""
-"Ritināšana kļūst plūdenāka un strauji neapstājas, kad beidzas ritināt. Lai "
-"stātos spēkā, programma ir jāpārstartē."
+"Ritināšana kļūst plūdenāka un strauji neapstājas, kad pārtraucat ritināt. "
+"Lai stātos spēkā, programma ir jāpārstartē."
 
 #: src/settings/SettingsGeneral.qml:79
 #, kde-format
@@ -1223,9 +1225,9 @@ msgid ""
 "hidden only in portrait orientation of the browser and are always shown if "
 "the browser is wider than its height."
 msgstr ""
-"Izvēlieties pogas, kuras vēlaties redzēt navigācijas joslā. Dažas no pogām "
-"var būt redzamas tika tad, ja pārlūks ir ainavas režīmā un tā platums ir "
-"lielāks par augstumu."
+"Izvēlieties pogas, kuras vēlaties redzēt navigācijas joslā. Dažas pogas var "
+"paslēpt tikai portreta orientācijā; tās vienmēr ir redzamas, ja pārlūka "
+"platums ir lielāks par augstumu."
 
 #: src/settings/SettingsNavigationBarPage.qml:36
 #, kde-format
@@ -1285,7 +1287,7 @@ msgstr "Noņemt lietotni"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No web apps installed"
-msgstr "Tīmekļa lietotnes nav ieinstalētas"
+msgstr "Nav instalētu tīmekļa lietotņu"
 
 #~ msgid ""
 #~ "Do you wish to continue?\n"
