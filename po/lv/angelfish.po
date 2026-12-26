@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: angelfish\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 01:06+0000\n"
-"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -728,7 +728,7 @@ msgstr "Lasīšanas režīms"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add to Application Launcher"
-msgstr "Pievienot programmu palaidējam"
+msgstr "Pievienot lietotņu palaidējam"
 
 #: src/qml/desktop/Desktop.qml:528 src/qml/Mobile.qml:125
 #, kde-format
@@ -986,7 +986,7 @@ msgstr "Kopīgot lapu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Add to Application Launcher"
-msgstr "Pievienot programmu palaidējam"
+msgstr "Pievienot lietotņu palaidējam"
 
 #: src/qml/WebAppNameDialog.qml:32
 #, kde-format
@@ -1195,7 +1195,7 @@ msgid ""
 "Requires app restart to take effect."
 msgstr ""
 "Ritināšana kļūst plūdenāka un strauji neapstājas, kad pārtraucat ritināt. "
-"Lai stātos spēkā, programma ir jāpārstartē."
+"Lai stātos spēkā, lietotne ir jāpārstartē."
 
 #: src/settings/SettingsGeneral.qml:79
 #, kde-format
@@ -1210,7 +1210,7 @@ msgid ""
 "take effect."
 msgstr ""
 "Tīmekļa vietnes savas krāsas iestatīs uz tumšo motīvu. Lai stātos spēkā, "
-"programma ir jāpārstartē."
+"lietotne ir jāpārstartē."
 
 #: src/settings/SettingsNavigationBarPage.qml:19
 #, kde-format
